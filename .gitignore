@@ -1,0 +1,17 @@
+# Environment variables
+.env
+.env*.local
+
+# Docker volume mounts (if local folder bind mounts are ever used)
+data/
+
+# OS and Editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node.js & local model caches
+node_modules/
+.cache/
+
