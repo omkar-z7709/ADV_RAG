@@ -15,3 +15,5 @@ Thumbs.db
 node_modules/
 .cache/
 
+# Compiled build output
+backend/dist/
